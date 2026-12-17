@@ -1,5 +1,7 @@
 # Neural-RIR
 
+This is the git hub page for my startup Neural RIR. I am currently not disclosing my schematics or designs however this page should be enough for a proof of work.
+
 ## Images
 
 ### IMG_20261121_203030382_HDR_AE.jpg
